@@ -1,14 +1,17 @@
 Quelques précisions pour travailler sur le site [confort-plus.orange.com]().
 
+
 ## Déploiement
 
 Le site est hébergé par GitHub : c’est la branche `gh-pages` qui est déployée. Son contenu correspond au répertoire `./docs/` sur la branche `main`.
+
 
 ## Servir le site en local sur `gh-pages`
 
 ```sh
 npx servor . index.html --browse --static 
 ```
+
 
 ## Redirections
 
