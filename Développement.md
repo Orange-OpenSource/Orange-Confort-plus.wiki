@@ -7,8 +7,6 @@ Le service qui gère l’internationalisation est instancié automatiquement. Po
 1. Dans le _template_, l’élément HTML qui contiendra la chaîne doit porter un attribut `data-i18n` avec une valeur en _camelCase_ : la clé de la chaine.
 2. Dans chaque dictionnaire (deux pour le moment), le fichier JSON correspondant doit contenir une entrée avec la clé en question, et en valeur un objet avec une clé `message`.
 
-### Exemple
-
 ```json
 "mainButton": {
 	"message": "Démarrer Confort+"
