@@ -22,3 +22,14 @@ Le cœur de l’application est écrit en TypeScript et compilé en JS. Cela ét
 
 Si votre fichier fait partie de la _toolbar_, il faut donc l’ajouter à la liste de fichiers dans la première entrée `toolbar`.
 Si votre fichier est un service, ou simplement propre à l’extension ou au cîoté serveur, il faut l’ajouter à la liste de fichiers correspondante.
+
+
+## Utiliser une icône Solaris
+
+Les icônes Solaris utilisées sont dans `src/assets/icons` et sont automatiquement compilées dans un _sprite_. Dans l’application, vous pouvez les utiliser facilement grâce au composant `<app-icon>` : 
+
+```html
+<app-icon data-name="Lightbulb" data-size="5rem"></app-icon>
+```
+
+**Note** : pas besoin d’indiquer le préfixe `ic_`, il est automatiquement utilisé. De plus `data-size` doit avoir une unité — et est pour le moment utilisé dans lmes attributs `width` et `height` (ce qui implique un carré…).
