@@ -33,3 +33,27 @@ Les icônes Solaris utilisées sont dans `src/assets/icons` et sont automatiquem
 ```
 
 **Note** : pas besoin d’indiquer le préfixe `ic_`, il est automatiquement utilisé. De plus `data-size` doit avoir une unité — et est pour le moment utilisé dans lmes attributs `width` et `height` (ce qui implique un carré…).
+
+
+## Tester l’extension navigateur
+
+Pour tester l’extension dans Chrome ou Firefox, il faut au préalable faire un `npm run build` puis `npm run zip` pour _packager_ l’extension.
+
+Ensuite, vous pouvez tenter le raccourci proposé par `web-ext`, via `npm run load:firefox` et `npm run load:chrome` — mais qui sont relativement instables : 
+* sur Ubuntu, la version Firefox ne fonctionnera pas si vous utilisez la version snap de Firefox.
+* le script pour chrome lance Chromium : vous pouvez changer dans le script l’argument `target`. Dans mon cas j’ai systématiquement un _warning_ au chargement, mais ça fonctionne.
+
+Si jamais ces scripts ne fonctionnent pas, on repasse en mode manuel/
+
+### Dans Firefox
+
+* Ouvrir un nouvel onglet sur [`about:debugging#/runtime/this-firefox`](about:debugging#/runtime/this-firefox),
+* Actionner « Charger un module complémentaire temporaire » et sélectionnez l’archive `orange-confort-plus-x.x.x-firefox.zip`,
+* Et voilà, allez surfer sur le web !
+
+### Dans Chrome / Edge / Chromium
+
+* Aller dans « Gérer les extensions »,
+* Actionner « Charger l’extension décompressée »,
+* Choisir le répertoire `dist/extension/` (en vous assurant que le fichier manifeste est celui de Chrome),
+* Et voilà !
