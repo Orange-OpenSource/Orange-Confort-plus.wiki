@@ -49,6 +49,7 @@ Si jamais ces scripts ne fonctionnent pas, on repasse en mode manuel/
 
 * Ouvrir un nouvel onglet sur [`about:debugging#/runtime/this-firefox`](about:debugging#/runtime/this-firefox),
 * Actionner « Charger un module complémentaire temporaire » et sélectionnez l’archive `orange-confort-plus-x.x.x-firefox.zip`,
+* Pour inspecter le _service worker_ : cliquez sur le bouton « Examiner » pour ouvrir la console du navigateur,
 * Et voilà, allez surfer sur le web !
 
 ### Dans Chrome / Edge / Chromium
@@ -56,4 +57,5 @@ Si jamais ces scripts ne fonctionnent pas, on repasse en mode manuel/
 * Aller dans « Gérer les extensions »,
 * Actionner « Charger l’extension décompressée »,
 * Choisir le répertoire `dist/extension/` (en vous assurant que le fichier manifeste est celui de Chrome),
+* Pour inspecter le _service worker_ : cliquez sur le lien « Travailleur du service » pour ouvrir la console du navigateur,
 * Et voilà !
