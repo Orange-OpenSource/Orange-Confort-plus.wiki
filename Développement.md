@@ -59,3 +59,8 @@ Si jamais ces scripts ne fonctionnent pas, on repasse en mode manuel/
 * Choisir le répertoire `dist/extension/` (en vous assurant que le fichier manifeste est celui de Chrome),
 * Pour inspecter le _service worker_ : cliquez sur le lien « Travailleur du service » pour ouvrir la console du navigateur,
 * Et voilà !
+
+## Trucs chelous dans les extensions
+
+* Les méthodes statiques privées de classe ne fonctionnent pas : il faut les déclarer explicitement comme des fonctions publiques, par exemple `toggleToolbar = () => { … }` au lieu de `private toggleToolbar() { … }`.
+* La mise à jour des attributs `data-*` via l’API `dataset` ne déclenche pas les `attributeChangedCallback()` dans Chrome : il faut utiliser `setAttribute('data-*', '')`.
