@@ -64,4 +64,4 @@ Si jamais ces scripts ne fonctionnent pas, on repasse en mode manuel/
 
 * Les méthodes statiques privées de classe ne fonctionnent pas : il faut les déclarer explicitement comme des fonctions publiques, par exemple `toggleToolbar = () => { … }` au lieu de `private toggleToolbar() { … }`.
 * La mise à jour des attributs `data-*` via l’API `dataset` ne déclenche pas les `attributeChangedCallback()` dans Chrome : il faut utiliser `setAttribute('data-*', '')`.
-   * Même chose pour l’accès au propriété DOM : `.title` ou `.hidden` par exemple doivent être évités et remplacés par `.setAttribute()`.
+   * Même chose pour l’accès aux propriétés DOM : `.title` ou `.hidden` par exemple doivent être évités et remplacés par `.setAttribute()`.
