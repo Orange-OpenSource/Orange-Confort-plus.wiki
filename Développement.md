@@ -21,7 +21,7 @@ Le service qui gère l’internationalisation est instancié automatiquement. Po
 Le cœur de l’application est écrit en TypeScript et compilé en JS. Cela étant dit, les fichiers JavaScript sont ensuite concaténés puis minifiés à l’aide de Terser : vous trouverez un fichier de configuration dans `build/`.
 
 Si votre fichier fait partie de la _toolbar_, il faut donc l’ajouter à la liste de fichiers dans la première entrée `toolbar`.
-Si votre fichier est un service, ou simplement propre à l’extension ou au cîoté serveur, il faut l’ajouter à la liste de fichiers correspondante.
+Si votre fichier est un service, ou simplement propre à l’extension ou au côté serveur, il faut l’ajouter à la liste de fichiers correspondante.
 
 
 ## Utiliser une icône Solaris
