@@ -24,6 +24,18 @@ Si votre fichier fait partie de la _toolbar_, il faut donc l’ajouter à la lis
 Si votre fichier est un service, ou simplement propre à l’extension ou au côté serveur, il faut l’ajouter à la liste de fichiers correspondante.
 
 
+## Ajouter un réglage
+
+Chaque réglage possède son propre fichier `.ts`. Voici une liste de règle à respecter pour que le réglage soit correctement implémenter : 
+
+* Ajouter le fichier dans `app/shared/settings`.
+* Ajouter le chemin du fichier dans `build/terser.js` comme les réglages existants.
+* Ajouter le nom du réglage et le nom de l'élément dans le dictionnaire de la catégorie correspondante (exemple: `app-font-family` dans `app/pages/settongs/categories/text.component.ts`.
+* Toujours dans la catégorie, ajouter le composant dans le template sans oublier la classe correspondante. Exemple : `<app-font-family class="c-text__setting"></app-font-family>`dans le template de `text.component.ts`.
+* Ajouter le nom du réglage et ses valeurs par défauts dans les modes qui attendent ce réglage à cet emplacement :  `assets/json/modes-of-use.json`.
+
+
+
 ## Utiliser une icône Solaris
 
 Les icônes Solaris utilisées sont dans `src/assets/icons` et sont automatiquement compilées dans un _sprite_. Dans l’application, vous pouvez les utiliser facilement grâce au composant `<app-icon>` : 
