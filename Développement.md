@@ -26,7 +26,7 @@ Si votre fichier est un service, ou simplement propre à l’extension ou au cô
 
 ## Ajouter un réglage
 
-Chaque réglage possède son propre fichier `.ts`. Voici une liste de règle à respecter pour que le réglage soit correctement implémenter : 
+Chaque réglage possède son propre fichier `.ts`. Voici une liste de règles à respecter pour que le réglage soit correctement implémenté : 
 
 * Ajouter le fichier dans `app/shared/settings`.
 * Ajouter le chemin du fichier dans `build/terser.js` comme les réglages existants.
