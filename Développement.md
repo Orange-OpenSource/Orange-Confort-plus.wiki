@@ -30,9 +30,11 @@ Chaque réglage possède son propre fichier `.ts`. Voici une liste de règles à
 
 * Ajouter le fichier dans `app/shared/settings`.
 * Ajouter le chemin du fichier dans `build/terser.js` comme les réglages existants.
-* Ajouter le nom du réglage et le nom de l'élément dans le dictionnaire de la catégorie correspondante (exemple: `app-font-family` dans `app/pages/settongs/categories/text.component.ts`.
-* Toujours dans la catégorie, ajouter le composant dans le template sans oublier la classe correspondante. Exemple : `<app-font-family class="c-text__setting"></app-font-family>`dans le template de `text.component.ts`.
-* Ajouter le nom du réglage et ses valeurs par défauts dans les modes qui attendent ce réglage à cet emplacement :  `assets/json/modes-of-use.json`.
+* Ajouter le nom du réglage et le nom de l'élément dans le dictionnaire de la palette dans `app/pages/home/components/mode.component.ts`.
+* Toujours dans le composant `mode`, ajouter le composant dans le template avec la classe `sc-mode__setting`.
+* Ajouter le nom du réglage et le nom de l'élément dans le dictionnaire de la catégorie correspondante (exemple: `app-font-family` dans `app/pages/settings/categories/text.component.ts`.
+* Toujours dans la catégorie, ajouter le composant dans le template sans oublier la classe correspondante et l'attribut `data-can-edit="true"`. Exemple : `<app-font-family class="c-text__setting" data-can-edit="true"></app-font-family>`dans le template de `text.component.ts`.
+* Ajouter le nom du réglage et ses valeurs par défauts dans les modes qui utilisent ce réglage à cet emplacement :  `assets/json/modes-of-use.json`.
 
 
 
