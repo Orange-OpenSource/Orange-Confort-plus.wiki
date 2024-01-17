@@ -7,7 +7,7 @@ Voici le mode opératoire pour tester une version d’Orange Confort+.
 
 ### Firefox
 
-1. Ouvrir un nouvel onglet sur [`about:debugging#/runtime/this-firefox`](about:debugging#/runtime/this-firefox),
+1. Ouvrir un nouvel onglet sur [about:debugging#/runtime/this-firefox](about:debugging#/runtime/this-firefox),
 2. Actionner le bouton « Charger un module complémentaire temporaire » et sélectionnez l’archive `orange-confort-plus-x.x.x-firefox.zip`,
 3. Et voilà !
 
