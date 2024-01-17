@@ -13,9 +13,9 @@ Voici le mode opératoire pour tester une version d’Orange Confort+.
 
 ### Chrome / Edge / Chromium
 
-1. Extraire l’extension de l’archive `.zip` téléchargée.
+1. Extraire l’extension de l’archive `.zip` téléchargée,
 2. Dans Chrome, aller dans « Gérer les extensions »,
-3. Actionner « Charger l’extension décompressée »,
+3. Actionner le bouton « Charger l’extension décompressée »,
 4. Choisir le répertoire `orange-confort-plus-x.x.x-chrome` préalablement extrait,
 5. Et voilà !
 
