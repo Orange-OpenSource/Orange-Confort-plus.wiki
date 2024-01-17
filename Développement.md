@@ -83,7 +83,7 @@ Si jamais ces scripts ne fonctionnent pas, on repasse en mode manuel/
 
 ## Gestion des versions
 
-Nous sommes en train de développer la prochaine version majeure : la v5. Lorsque nous publions une version, et tant que ce ngest pas une version finale stable, nous suivons [les bonnes pratiques de versionnement de NPM](https://docs.npmjs.com/cli/v10/commands/npm-version) : `npm version premajor` par exemple, avec un argument `--preid alpha` pour rester en alpha.
+Nous sommes en train de développer la prochaine version majeure : la v5. Lorsque nous publions une version, et tant que ce n’est pas une version finale stable, nous suivons [les bonnes pratiques de versionnement de NPM](https://docs.npmjs.com/cli/v10/commands/npm-version) : `npm version premajor` par exemple, avec un argument `--preid alpha` pour rester en alpha.
 
 Voici [un exemple des différentes manœuvres possibles, sur StackOverflow](https://stackoverflow.com/a/63112599).
 
@@ -93,8 +93,8 @@ Pour faire une nouvelle version, il faut donc :
 2. puis un `npm version premajor` tant qu’on reste sur le canal `alpha`,
 3. pousser la nouvelle version sur GitHub avec `git push && git push --tags`,
 4. créer la _release_ sur GitHub depuis [la liste des _tags_](https://github.com/Orange-OpenSource/Orange-Confort-plus/tags), en faisant _"Create release from tag"_ : 
-  * pensez à cocher _"Set as a pre-release"_ tant qu’on n’est pas sur une version finale stable ;
-  * n’oubliez pas d’y joindre les deux archives `.zip` générées à la racine du projet (et dont le numéro doit correspondre à celui de votre version).
+   * pensez à cocher _"Set as a pre-release"_ tant qu’on n’est pas sur une version finale stable ;
+   * n’oubliez pas d’y joindre les deux archives `.zip` générées à la racine du projet (et dont le numéro doit correspondre à celui de votre version).
 
 Et voilà !
 
