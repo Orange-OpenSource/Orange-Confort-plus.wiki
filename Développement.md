@@ -79,3 +79,10 @@ Si jamais ces scripts ne fonctionnent pas, on repasse en mode manuel/
 * Les méthodes statiques privées de classe ne fonctionnent pas : il faut les déclarer explicitement comme des fonctions publiques, par exemple `toggleToolbar = () => { … }` au lieu de `private toggleToolbar() { … }`.
 * La mise à jour des attributs `data-*` via l’API `dataset` ne déclenche pas les `attributeChangedCallback()` dans Chrome : il faut utiliser `setAttribute('data-*', '')`.
    * Même chose pour l’accès aux propriétés DOM : `.title` ou `.hidden` par exemple doivent être évités et remplacés par `.setAttribute()`.
+
+
+## Gestion des versions
+
+Nous sommes en train de développer la prochaine version majeure : la v5. Lorsque nous publions une version, et tant que ce ngest pas une version finale stable, nous suivons [les bonnes pratiques de versionnement de NPM](https://docs.npmjs.com/cli/v10/commands/npm-version) : `npm version premajor` par exemple, avec un argument `--preid alpha` pour rester en alpha.
+
+Voici [un exemple des différentes manœuvres possibles, sur StackOverflow](https://stackoverflow.com/a/63112599).
