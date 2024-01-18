@@ -46,7 +46,7 @@ Les icônes Solaris utilisées sont dans `src/assets/icons` et sont automatiquem
 <app-icon data-name="Lightbulb" data-size="5rem"></app-icon>
 ```
 
-**Note** : pas besoin d’indiquer le préfixe `ic_`, il est automatiquement utilisé. De plus `data-size` doit avoir une unité — et est pour le moment utilisé dans lmes attributs `width` et `height` (ce qui implique un carré…).
+**Note** : pas besoin d’indiquer le préfixe `ic_`, il est automatiquement utilisé. De plus `data-size` doit avoir une unité — et est pour le moment utilisé dans les attributs `width` et `height` (ce qui implique un carré…).
 
 
 ## Tester l’extension navigateur
