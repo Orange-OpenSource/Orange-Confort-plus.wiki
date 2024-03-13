@@ -76,7 +76,7 @@ Si jamais ces scripts ne fonctionnent pas, on repasse en mode manuel/
 
 ## Trucs chelous dans les extensions
 
-* Les méthodes statiques privées de classe ne fonctionnent pas : il faut les déclarer explicitement comme des fonctions publiques, par exemple `toggleToolbar = () => { … }` au lieu de `private toggleToolbar() { … }`.
+* Les méthodes de classe ne fonctionnent pas : il faut les déclarer explicitement comme des fonctions avec la syntaxe des fonctions fléchées, par exemple `toggleToolbar = () => { … }` au lieu de `toggleToolbar() { … }`.
 * La mise à jour des attributs `data-*` via l’API `dataset` ne déclenche pas les `attributeChangedCallback()` dans Chrome : il faut utiliser `setAttribute('data-*', '')`.
    * Même chose pour l’accès aux propriétés DOM : `.title` ou `.hidden` par exemple doivent être évités et remplacés par `.setAttribute()`.
 
