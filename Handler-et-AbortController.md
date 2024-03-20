@@ -4,9 +4,9 @@ Dans un projet Web Component avec TypeScript, on peut rencontrer les **handlers*
 * Les handlers sont souvent utilisés pour gérer des événements ou des actions déclenchées par l'utilisateur, tels que des clics de souris, des soumissions de formulaires, etc.
 * En TypeScript, on peut définir des types forts pour vos handlers, ce qui améliore la sécurité et la clarté du code.
 * Avantages :
-> Facilité de gestion des événements utilisateur
-> Types forts avec TypeScript pour une meilleure détection des erreurs
-> Facilité d'intégration dans les composants Web
+> * Facilité de gestion des événements utilisateur
+  * Types forts avec TypeScript pour une meilleure détection des erreurs
+  * Facilité d'intégration dans les composants Web
 * Inconvénients :
 > Les handlers sont plus adaptés pour les interactions utilisateur directes plutôt que pour la gestion de tâches asynchrones ou de requêtes réseau
 
