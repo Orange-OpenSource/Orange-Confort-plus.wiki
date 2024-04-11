@@ -26,14 +26,14 @@ Si votre fichier est un service, ou simplement propre à l’extension ou au cô
 
 ## Ajouter un réglage
 
-Chaque réglage possède son propre fichier `.ts`. Voici une liste de règles à respecter pour que le réglage soit correctement implémenté : 
+Chaque réglage possède son propre service dans `app/services/settings` et un bouton réglage accompagné de son bouton modale dans `app/shared/settings`. Voici une liste de règles à respecter pour que le réglage soit correctement implémenté : 
 
-* Ajouter le fichier dans `app/shared/settings`.
-* Ajouter le chemin du fichier dans `build/terser.js` comme les réglages existants.
-* Ajouter le nom du réglage et le nom de l'élément dans le dictionnaire de la palette dans `app/pages/home/components/mode.component.ts`.
-* Toujours dans le composant `mode`, ajouter le composant dans le template avec la classe `sc-mode__setting`.
-* Ajouter le nom du réglage et le nom de l'élément dans le dictionnaire de la catégorie correspondante (exemple: `app-font-family` dans `app/pages/settings/categories/text.component.ts`.
-* Toujours dans la catégorie, ajouter le composant dans le template sans oublier la classe correspondante et l'attribut `data-can-edit="true"`. Exemple : `<app-font-family class="c-text__setting" data-can-edit="true"></app-font-family>`dans le template de `text.component.ts`.
+* Ajouter le composant dans `app/shared/settings`.
+* Ajouter le service dans `app/services/settings` et déclarer son instance dans `app/core/services.core.ts`.
+* Ajouter le chemin des des nouveaux fichiers dans `build/terser.js` comme les réglages existants.
+* Ajouter dans `app/pages/home/components/mode.component.ts` le composant dans le template avec la classe `sc-mode__setting`.
+* Ajouter le composant dans le template de la catégorie sans oublier la classe correspondante et l'attribut `data-can-edit="true"`. 
+Exemple : `<app-font-family class="c-category__setting" data-can-edit="true"></app-font-family>`dans le template de `app/pages/settings/categories/text.component.ts`.
 * Ajouter le nom du réglage et ses valeurs par défauts dans les modes qui utilisent ce réglage à cet emplacement :  `assets/json/modes-of-use.json`.
 
 
