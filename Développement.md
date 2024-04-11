@@ -26,14 +26,14 @@ Si votre fichier est un service, ou simplement propre à l’extension ou au cô
 
 ## Ajouter un réglage
 
-Chaque réglage possède son propre service dans `app/services/settings` et un bouton réglage accompagné de son bouton modale dans `app/shared/settings`. Voici une liste de règles à respecter pour que le réglage soit correctement implémenté : 
+Chaque réglage possède son propre service dans `app/services/settings` et un composant qui inclut un bouton réglage accompagné de son bouton modale dans `app/shared/settings`. Voici une checklist à respecter pour que le réglage soit correctement implémenté : 
 
-* Ajouter le composant dans `app/shared/settings`.
 * Ajouter le service dans `app/services/settings` et déclarer son instance dans `app/core/services.core.ts`.
-* Ajouter le chemin des des nouveaux fichiers dans `build/terser.js` comme les réglages existants.
-* Ajouter dans `app/pages/home/components/mode.component.ts` le composant dans le template avec la classe `sc-mode__setting`.
+* Ajouter le composant dans `app/shared/settings`.
+* Ajouter le chemin des nouveaux fichiers dans `build/terser.js` comme les réglages existants.
+* Ajouter le composant dans `app/pages/home/components/mode.component.ts` dans le template avec la classe `sc-mode__setting`.
 * Ajouter le composant dans le template de la catégorie sans oublier la classe correspondante et l'attribut `data-can-edit="true"`. 
-Exemple : `<app-font-family class="c-category__setting" data-can-edit="true"></app-font-family>`dans le template de `app/pages/settings/categories/text.component.ts`.
+Exemple : `<app-font-family class="c-category__setting" data-can-edit="true"></app-font-family>` dans le template de `app/pages/settings/categories/text.component.ts`.
 * Ajouter le nom du réglage et ses valeurs par défauts dans les modes qui utilisent ce réglage à cet emplacement :  `assets/json/modes-of-use.json`.
 
 
