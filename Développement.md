@@ -35,6 +35,7 @@ Chaque réglage possède son propre service dans `app/services/settings` et un c
 * Ajouter le composant dans le template de la catégorie sans oublier la classe correspondante et l'attribut `data-can-edit="true"`. 
 Exemple : `<app-font-family class="c-category__setting" data-can-edit="true"></app-font-family>` dans le template de `app/pages/settings/categories/text.component.ts`.
 * Ajouter le nom du réglage et ses valeurs par défauts dans les modes qui utilisent ce réglage à cet emplacement :  `assets/json/modes-of-use.json`.
+* Ajouter dans `pause.service.ts` le nouveau réglage pour brancher son service à la fonctionnalité de pause.
 
 
 
