@@ -59,3 +59,5 @@ help/
 ```
 
 Si un jour la V4 est décomissionnée, ces fichiers pourraient être supprimés (en assumant le fait que des V4 versions serveurs pourraient atterrir sur des 404).
+
+La page `fonts/size-adjust.html` a servi de référence dans un POC, pas certain de l’intérêt de la conserver.
