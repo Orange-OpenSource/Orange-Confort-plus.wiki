@@ -47,3 +47,15 @@ serveur/
 
 ```
 
+## Fichiers _legacy_
+
+Certains fichiers utilisés par la V4 doivent impérativement rester à la racine : 
+
+```
+cookie.html
+gifpage.html
+testpage.html
+help/
+```
+
+Si un jour la V4 est décomissionnée, ces fichiers pourraient être supprimés (en assumant le fait que des V4 versions serveurs pourraient atterrir sur des 404).
