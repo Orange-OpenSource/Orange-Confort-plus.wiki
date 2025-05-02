@@ -53,8 +53,6 @@ Certains fichiers utilisés par la V4 doivent impérativement rester à la racin
 
 ```
 cookie.html
-gifpage.html
-testpage.html
 help/
 ```
 
