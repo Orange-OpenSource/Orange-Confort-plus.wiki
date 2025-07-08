@@ -49,7 +49,7 @@ serveur/
 
 ## Fichiers _legacy_
 
-Certains fichiers sont indispensables pour le fonctionnement de la V4 côté serveur, en supplément du site de la v4 :+1: v4/
+Certains fichiers sont indispensables pour le fonctionnement de la V4 côté serveur, en supplément du site de la v4 : v4/
 
 ```
 cookie.html
