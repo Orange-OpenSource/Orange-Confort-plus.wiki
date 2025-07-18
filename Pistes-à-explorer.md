@@ -6,6 +6,12 @@ Différentes ressources glanées lors de nos veilles respectives, qui pourraient
 
 ## Architecture
 
+### À questionner
+
+- Embarquer des services tiers : un service pour injecter des scripts tiers ? Un répertoire `vendors` embarqué dans l’extension ?
+- Mettre en place un _store_
+- Contribution des traductions : éditeur visuel ? Peut-être basé sur xliff ou getText ?
+
 ### Mise en place d’un _store_
 
 - Une piste très basique utilisant un `Proxy` natif en JavaScript, par Chris Fernandi, sur [GoMakeThings](https://gomakethings.com/simple-reactive-data-stores-with-vanilla-javascript-and-proxies/).
