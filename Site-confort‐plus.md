@@ -12,6 +12,12 @@ Le site est hébergé par GitHub : c’est la branche `gh-pages` qui est déploy
 npx servor . index.html --browse --static 
 ```
 
+## Configuration GitHub Pages
+
+Par défaut, GitHub Pages s’appuie sur Jekyll pour servir des sites statiques. Non seulement c’est inutile dans notre cas, mais c’est même pénalisant car Jekyll ignore les répertoires commençant par un `.` ou un `_`, ce qui est le cas pour les fichiers de traductions de Confort+.
+
+Un fichier `.nojekyll` est ainsi placé à la racine du site sur `gh-pages` : c’est une convention GitHub pour signaler que Jekyll ne doit pas être utilisé sur ce site.
+
 
 ## Redirections
 
