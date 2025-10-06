@@ -91,7 +91,7 @@ Voici [un exemple des différentes manœuvres possibles, sur StackOverflow](http
 Pour faire une nouvelle version, il faut donc :
 
 1. s’assurer d’être à jour sur `develop`,
-2. puis un `npm version prerelease` tant qu’on reste sur le canal `alpha`,
+2. puis utiliser `npm version` pour incrémenter la version, avec un mot-clé parmi `patch`, `minor` et `major`. Si une nouvelle version expérimentale doit être menée, on pourra réutiliser le mot-clé `prerelease` qui dispose de sous-options supplémentaires.
 3. pousser la nouvelle version sur GitHub avec `git push && git push --tags`,
 4. créer la _release_ sur GitHub depuis [la liste des _tags_](https://github.com/Orange-OpenSource/Orange-Confort-plus/tags), en faisant _"Create release from tag"_ : 
    * pensez à cocher _"Set as a pre-release"_ tant qu’on n’est pas sur une version finale stable ;
