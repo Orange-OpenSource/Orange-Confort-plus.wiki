@@ -3,7 +3,13 @@ Quelques précisions pour travailler sur le site [confort-plus.orange.com](https
 
 ## Déploiement
 
-Le site est hébergé par GitHub : c’est la branche `gh-pages` qui est déployée. Son contenu correspond (pour le moment) au répertoire `./docs/` sur la branche `main`.
+Le site est hébergé par GitHub : c’est la branche `gh-pages` qui est déployée. Son contenu correspond (pour le moment) au répertoire `./docs/` sur la branche `main`, avec de nombreux fichiers supplémentaires liés à l’historique du site.
+
+Pour faire simple, si vous devez mettre à jour le site : récupérez les fichiers modifiés dans `/docs` depuis la dernière mise à jour du site, et collez-les **à la racine** de la branche `gh-pages`.
+
+
+> [!NOTE]
+> Il est recommandé d’utiliser un `worktree` Git dédié à la branche `gh-pages` pour gérer ça et limiter les risques de fichiers oubliés, de conflits et plus généralement d’erreurs. Les branches `main` et `gh-pages` n’ont pas la même structure, et c’est précisément à ça que servent les `worktree`.
 
 
 ## Servir le site en local sur `gh-pages`
